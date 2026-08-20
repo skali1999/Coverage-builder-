@@ -436,7 +436,7 @@ function App() {
         type="button"
         className="fixed flex items-center gap-6 rounded-full px-16 h-44 chat-btn"
         style={{
-          bottom: "100px",
+          bottom: "130px",
           right: "max(16px, calc((100vw - 480px) / 2 + 16px))",
           zIndex: "var(--zSticky)" as string,
           backgroundColor: "var(--surfaceFillHighlight)",
